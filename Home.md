@@ -3,3 +3,5 @@
 Значения стандартных типов форм данных - [https://docs.joomla.org/Standard_form_field_types](https://docs.joomla.org/Standard_form_field_types)
 
 [https://docs.joomla.org/List_form_field_type](https://docs.joomla.org/List_form_field_type)
+
+[https://docs.joomla.org/Creating_a_basic_index_file](https://docs.joomla.org/Creating_a_basic_index_file)
