@@ -7,3 +7,5 @@
 [https://docs.joomla.org/Creating_a_basic_index_file](https://docs.joomla.org/Creating_a_basic_index_file)
 
 [https://docs.joomla.org/JApplication/getCfg](https://docs.joomla.org/JApplication/getCfg)
+
+[http://getbootstrap.com/css/](http://getbootstrap.com/css/)
