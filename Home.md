@@ -9,3 +9,5 @@
 [https://docs.joomla.org/JApplication/getCfg](https://docs.joomla.org/JApplication/getCfg)
 
 [http://getbootstrap.com/css/](http://getbootstrap.com/css/)
+
+[Адаптивная сетка Bootstrap для верстки шаблона сайта](http://www.joomla-study.ru/lessons/adaptivnaia-setka-bootstrap-dlia-verstki-shablona-saita)
