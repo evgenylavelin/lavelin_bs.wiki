@@ -10,4 +10,4 @@
 
 [http://getbootstrap.com/css/](http://getbootstrap.com/css/)
 
-[Адаптивная сетка Bootstrap для верстки шаблона сайта](http://www.joomla-study.ru/lessons/adaptivnaia-setka-bootstrap-dlia-verstki-shablona-saita)
+[Адаптивная сетка Bootstrap для верстки шаблона сайта](http://www.joomla-study.ru/lessons/adaptivnaia-setka-bootstrap-dlia-verstki-shablona-saita)[(видео)](https://www.youtube.com/watch?v=Hni0LL_o3ZE)
