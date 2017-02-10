@@ -11,3 +11,5 @@
 [http://getbootstrap.com/css/](http://getbootstrap.com/css/)
 
 [Адаптивная сетка Bootstrap для верстки шаблона сайта](http://www.joomla-study.ru/lessons/adaptivnaia-setka-bootstrap-dlia-verstki-shablona-saita)[(видео)](https://www.youtube.com/watch?v=Hni0LL_o3ZE)
+
+[https://docs.joomla.org/Understanding_Joomla!_templates](https://docs.joomla.org/Understanding_Joomla!_templates)
