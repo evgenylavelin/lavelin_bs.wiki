@@ -1,4 +1,6 @@
 
+[https://docs.joomla.org/Portal:Template_Development](https://docs.joomla.org/Portal:Template_Development)
+
 [https://docs.joomla.org/JDocument/addStyleSheet](https://docs.joomla.org/JDocument/addStyleSheet)
 
 
