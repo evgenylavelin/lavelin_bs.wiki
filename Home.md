@@ -1,8 +1,8 @@
+[https://docs.joomla.org/Adding_JavaScript](https://docs.joomla.org/Adding_JavaScript)
 
 [https://docs.joomla.org/Portal:Template_Development](https://docs.joomla.org/Portal:Template_Development)
 
 [https://docs.joomla.org/JDocument/addStyleSheet](https://docs.joomla.org/JDocument/addStyleSheet)
-
 
 [https://docs.joomla.org/Understanding_Joomla!_templates](https://docs.joomla.org/Understanding_Joomla!_templates)
 
