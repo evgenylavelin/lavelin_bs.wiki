@@ -1,3 +1,5 @@
+[https://docs.joomla.org/Portal:Template_Development/ru](https://docs.joomla.org/Portal:Template_Development/ru)
+
 [http://getbootstrap.com/css/#responsive-utilities](http://getbootstrap.com/css/#responsive-utilities)
 
 [http://getbootstrap.com/components/#navbar](http://getbootstrap.com/components/#navbar)
