@@ -1,3 +1,5 @@
+[http://getbootstrap.com/css/#responsive-utilities](http://getbootstrap.com/css/#responsive-utilities)
+
 [http://getbootstrap.com/components/#navbar](http://getbootstrap.com/components/#navbar)
 
 [https://docs.joomla.org/Adding_JavaScript](https://docs.joomla.org/Adding_JavaScript)
